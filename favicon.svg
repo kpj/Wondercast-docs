@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wondercast App Icon — Default Appearance (Broadcast Stem) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Twilight Indigo canvas background -->
+    <linearGradient id="bgGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2B2680"/>
+      <stop offset="50%" stop-color="#16154A"/>
+      <stop offset="100%" stop-color="#090A24"/>
+    </linearGradient>
+
+    <radialGradient id="topSheen" cx="50%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#6A64EB" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#16154A" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="centerGlow" cx="50%" cy="42.77%" r="48%">
+      <stop offset="0%" stop-color="#FFE294" stop-opacity="0.34"/>
+      <stop offset="30%" stop-color="#F0AE40" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#4A41B8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090A24" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="starHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7D9" stop-opacity="0.50"/>
+      <stop offset="58%" stop-color="#F4BC4E" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#F4BC4E" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Wonder Spark mic head -->
+    <linearGradient id="starGrad" x1="20%" y1="5%" x2="80%" y2="95%">
+      <stop offset="0%" stop-color="#FFFDF6"/>
+      <stop offset="46%" stop-color="#FFE494"/>
+      <stop offset="100%" stop-color="#ECA633"/>
+    </linearGradient>
+
+    <!-- Stepped concentric broadcast waves -->
+    <linearGradient id="arcGrad1" gradientUnits="userSpaceOnUse" x1="512" y1="254" x2="512" y2="654">
+      <stop offset="0%" stop-color="#FFF9E3"/>
+      <stop offset="55%" stop-color="#FFE8A6"/>
+      <stop offset="100%" stop-color="#F8CA69"/>
+    </linearGradient>
+
+    <linearGradient id="arcGrad2" gradientUnits="userSpaceOnUse" x1="512" y1="214" x2="512" y2="694">
+      <stop offset="0%" stop-color="#FFF6DB"/>
+      <stop offset="100%" stop-color="#F4D38C"/>
+    </linearGradient>
+
+    <linearGradient id="arcGrad3" gradientUnits="userSpaceOnUse" x1="512" y1="174" x2="512" y2="734">
+      <stop offset="0%" stop-color="#F2F4FF"/>
+      <stop offset="100%" stop-color="#D8DEFF"/>
+    </linearGradient>
+
+    <!-- Sculpted microphone body -->
+    <linearGradient id="stemBodyGrad" gradientUnits="userSpaceOnUse" x1="512" y1="596" x2="512" y2="888">
+      <stop offset="0%" stop-color="#F7F8FF"/>
+      <stop offset="50%" stop-color="#CFD7FF"/>
+      <stop offset="100%" stop-color="#8B96E0"/>
+    </linearGradient>
+    <clipPath id="favicon_squircle">
+      <rect width="1024" height="1024" rx="224" ry="224"/>
+    </clipPath>
+  </defs>
+
+  
+  <g clip-path="url(#favicon_squircle)">
+<rect width="1024" height="1024" fill="url(#bgGrad)"/>
+  <rect width="1024" height="1024" fill="url(#topSheen)"/>
+  <rect width="1024" height="1024" fill="url(#centerGlow)"/>
+  <circle cx="512" cy="438" r="228" fill="url(#starHalo)"/>
+
+  <g fill="none" stroke="url(#arcGrad3)" stroke-width="26" stroke-linecap="round" opacity="0.44">
+    <path d="M 234.62,654.71 A 352,352 0 0 1 310.1,149.66"/>
+    <path d="M 713.9,149.66 A 352,352 0 0 1 789.38,654.71"/>
+  </g>
+  <g fill="none" stroke="url(#arcGrad2)" stroke-width="29" stroke-linecap="round" opacity="0.72">
+    <path d="M 283.19,592.34 A 276,276 0 0 1 342.08,220.51"/>
+    <path d="M 681.92,220.51 A 276,276 0 0 1 740.81,592.34"/>
+  </g>
+  <g fill="none" stroke="url(#arcGrad1)" stroke-width="32" stroke-linecap="round" opacity="0.96">
+    <path d="M 340.53,537 A 198,198 0 0 1 379.51,290.86"/>
+    <path d="M 644.49,290.86 A 198,198 0 0 1 683.47,537"/>
+  </g>
+
+  <path d="M 450.36,598.58 A 172,172 0 0 0 573.64,598.58 C 583.91,594.63 589.64,606.58 579.64,620.58 C 569.64,636.58 554,652 552,676 L 538,860 A 26,26 0 0 1 486,860 L 472,676 C 470,652 454.36,636.58 444.36,620.58 C 434.36,606.58 440.09,594.63 450.36,598.58 Z" fill="url(#stemBodyGrad)" opacity="0.94"/>
+
+  <path d="M 507.8,331.5 Q 512,318 516.2,331.5 C 543.69,419.85 530.15,406.31 618.5,433.8 Q 632,438 618.5,442.2 C 530.15,469.69 543.69,456.15 516.2,544.5 Q 512,558 507.8,544.5 C 480.31,456.15 493.85,469.69 405.5,442.2 Q 392,438 405.5,433.8 C 493.85,406.31 480.31,419.85 507.8,331.5 Z" fill="url(#starGrad)"/>
+  </g>
+</svg>

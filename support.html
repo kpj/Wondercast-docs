@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wondercast — Support &amp; FAQ</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --card: #f5f5f7;
+      --accent: #3e3bb0;
+      --border: #d2d2d7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --card: #1c1c1e;
+        --accent: #7571f5;
+        --border: #38383a;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+    .lead {
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 1.35rem;
+      margin-bottom: 0.35rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0;
+    }
+    a {
+      color: var(--accent);
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Wondercast Support &amp; FAQ</h1>
+    <p class="lead">Setup tips, TestFlight guidance, and contact details for Wondercast on iPhone and iPad.</p>
+
+    <div class="card">
+      <strong>Need help or found a bug?</strong><br>
+      Open an issue on <a href="https://github.com/kpj/Wondercast-docs/issues">GitHub Issues</a> or email <a href="mailto:kim.philipp.jablonski@gmail.com">kim.philipp.jablonski@gmail.com</a>. Please include your iOS/iPadOS version and the Wondercast version shown at the bottom of <strong>Settings → Help &amp; Setup</strong>.
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>How do I connect a free Google Gemini API key?</h3>
+    <p>During onboarding (or anytime in <strong>Settings → AI &amp; Speech → Guided Gemini Key Setup</strong>), tap <strong>Open Google AI Studio</strong>, sign in with your Google account, create an API key, and tap <strong>Paste</strong>. Wondercast verifies your key with a lightweight zero-token check and saves it privately in your iPhone's Keychain.</p>
+
+    <h3>Can I use Wondercast without an API key?</h3>
+    <p>Yes. On devices that support Apple Intelligence, tap <strong>Try On-Device Preview (Limited)</strong> during onboarding or select <strong>On-Device (Apple Intelligence)</strong> in Settings. Wondercast will retrieve external references from Wikipedia and OpenAlex, verify answers on-device, and synthesize audio using Apple's built-in <code>AVSpeechSynthesizer</code>. You can also configure any OpenAI-compatible endpoint in Settings.</p>
+
+    <h3>How do I ask questions with Siri?</h3>
+    <p>Say <em>"Hey Siri, ask Wondercast"</em> or <em>"Add a question to Wondercast"</em>. To also capture local place and weather context when asking via Siri while the app is in the background, set Location access to <strong>Always</strong> for Wondercast in iOS Settings.</p>
+
+    <h3>How do scheduled podcasts and quota auto-retry work?</h3>
+    <p>In <strong>Settings</strong>, you can enable a weekly podcast schedule or auto-generation when your unanswered/unfeatured backlog crosses a duration threshold. Background tasks run opportunistically via iOS <code>BGProcessingTask</code> (especially when plugged in overnight). If a Gemini daily quota limit is reached and <strong>Auto-Retry After Quota Reset</strong> is enabled, Wondercast schedules a background retry after the quota resets while charging.</p>
+
+    <h3>How do I send TestFlight beta feedback?</h3>
+    <p>Take a screenshot while testing to send feedback directly through the Apple TestFlight app, open an issue on <a href="https://github.com/kpj/Wondercast-docs/issues">GitHub Issues</a>, or email <a href="mailto:kim.philipp.jablonski@gmail.com">kim.philipp.jablonski@gmail.com</a>.</p>
+
+    <h3>How do I remove my API keys or delete my data?</h3>
+    <p>Open <strong>Settings → AI &amp; Speech</strong> (or <strong>Research Sources</strong>) and tap <strong>Remove Saved API Key</strong>. You can swipe to delete individual questions or podcast episodes in the app, or uninstall Wondercast to erase all local data.</p>
+
+    <footer>
+      <a href="privacy.html">Privacy Policy</a> · <a href="index.html">Home</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wondercast — Privacy Policy</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --card: #f5f5f7;
+      --accent: #3e3bb0;
+      --border: #d2d2d7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --card: #1c1c1e;
+        --accent: #7571f5;
+        --border: #38383a;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin-bottom: 0.25rem;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .callout {
+      background: var(--card);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+    a {
+      color: var(--accent);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Wondercast Privacy Policy</h1>
+    <p class="updated">Effective date: December 14, 2026</p>
+
+    <div class="callout">
+      <strong>Summary:</strong> Wondercast does not require an app account, contains zero ads or third-party analytics/tracking SDKs, and the developer does not collect, access, or sell your personal data. Your questions, answers, API keys, and generated podcasts stay locally on your device and are only sent to the AI or reference services you choose to use.
+    </div>
+
+    <h2>1. Local-First Storage</h2>
+    <p>Questions, verified answers, citations, podcast scripts, generated audio files, and preferences are stored locally on your device using SwiftData and the app's private container. Onboarding and UI tip flags are stored in standard app preferences (<code>UserDefaults</code>). Any API keys you enter (Google Gemini, OpenAI-compatible, or optional Tavily) are stored privately in the iOS Keychain and are never transmitted to the developer.</p>
+
+    <h2>2. AI Providers &amp; Speech Synthesis (On-Device &amp; Bring Your Own Key)</h2>
+    <ul>
+      <li><strong>On-Device (Apple Intelligence &amp; AVSpeech):</strong> When using On-Device mode, drafting, verification, and speech synthesis run locally on your device without sending prompts to cloud AI servers.</li>
+      <li><strong>Google Gemini:</strong> When you configure your own Gemini API key, your questions, optional context annotations, and podcast scripts are sent directly from your device to Google's Gemini API (<code>generativelanguage.googleapis.com</code>) under Google's privacy policy and terms. When Google Search grounding is enabled, Gemini may query Google Search and Google Maps to ground answers. If Gemini TTS is enabled, podcast scripts are sent to Gemini to synthesize audio.</li>
+      <li><strong>OpenAI-Compatible Providers:</strong> If you choose an OpenAI-compatible provider, prompts are sent directly from your device to the base URL you configure (defaulting to <code>api.openai.com</code>) using your own API key.</li>
+    </ul>
+
+    <h2>3. Research &amp; Reference Sources</h2>
+    <p>When Google Search grounding is not active (such as On-Device mode, OpenAI-compatible providers, or Gemini fallback), Wondercast retrieves public reference context directly from Wikipedia (<code>en.wikipedia.org</code>) and OpenAlex (<code>api.openalex.org</code>). If you optionally add a Tavily API key in Settings, search queries are also sent to Tavily (<code>api.tavily.com</code>).</p>
+
+    <h2>4. Optional Location, Nearby Places &amp; Weather Context</h2>
+    <p>Location access is optional. If you grant "When In Use" permission (or choose "Always" in iOS Settings to enable background Siri capture), Wondercast records where a question was asked, uses Apple MapKit for reverse geocoding and nearby landmarks, and queries Open-Meteo (<code>api.open-meteo.com</code>) with geographic coordinates only—no user or device identifiers—to annotate local weather. You can disable Rich Context Annotations anytime in Settings.</p>
+
+    <h2>5. Notifications &amp; Siri / App Intents</h2>
+    <p>Wondercast uses local on-device notifications only (to alert you when a scheduled or threshold podcast is ready) and Apple App Intents for Siri and Shortcuts integration. No push notification servers are used.</p>
+
+    <h2>6. Tracking &amp; Third-Party SDKs</h2>
+    <p>Wondercast includes zero third-party advertising, analytics, or crash-tracking SDKs and does not track you across apps or websites.</p>
+
+    <h2>7. Deleting Your Data</h2>
+    <p>You can delete individual questions or podcast episodes inside the app, remove saved API keys anytime in Settings, or uninstall Wondercast to remove all local app data.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have questions about this Privacy Policy, open an issue on <a href="https://github.com/kpj/Wondercast-docs/issues">GitHub Issues</a> or email <a href="mailto:kim.philipp.jablonski@gmail.com">kim.philipp.jablonski@gmail.com</a>.</p>
+
+    <footer>
+      <a href="support.html">Wondercast Support</a> · <a href="index.html">Home</a>
+    </footer>
+  </main>
+</body>
+</html>
