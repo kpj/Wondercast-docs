@@ -79,17 +79,17 @@
 <body>
   <main>
     <h1>Wondercast Support &amp; FAQ</h1>
-    <p class="lead">Setup tips, TestFlight guidance, and contact details for Wondercast on iPhone and iPad.</p>
+    <p class="lead">Setup tips, frequently asked questions, and contact details for Wondercast on iPhone.</p>
 
     <div class="card">
       <strong>Need help or found a bug?</strong><br>
-      Open an issue on <a href="https://github.com/kpj/Wondercast-docs/issues">GitHub Issues</a> or email <a href="mailto:kim.philipp.jablonski@gmail.com">kim.philipp.jablonski@gmail.com</a>. Please include your iOS/iPadOS version and the Wondercast version shown at the bottom of <strong>Settings → Help &amp; Setup</strong>.
+      Open an issue on <a href="https://github.com/kpj/Wondercast-docs/issues">GitHub Issues</a> or email <a href="mailto:kim.philipp.jablonski@gmail.com">kim.philipp.jablonski@gmail.com</a>. Please include your iOS version and the Wondercast version shown at the bottom of <strong>Settings → Help &amp; Setup</strong>.
     </div>
 
     <h2>Frequently Asked Questions</h2>
 
     <h3>How do I connect a free Google Gemini API key?</h3>
-    <p>During onboarding (or anytime in <strong>Settings → AI &amp; Speech → Guided Gemini Key Setup</strong>), tap <strong>Open Google AI Studio</strong>, sign in with your Google account, create an API key, and tap <strong>Paste</strong>. Wondercast verifies your key with a lightweight zero-token check and saves it privately in your iPhone's Keychain.</p>
+    <p>During onboarding (or anytime in <strong>Settings → AI &amp; Speech → Guided Gemini Key Setup</strong>), tap <strong>Open Google AI Studio</strong>, sign in with your Google account, create an API key, and tap <strong>Paste</strong>. Wondercast verifies your key with a lightweight zero-token check and saves it privately in your iPhone's Keychain. Free Tier keys include Gemini AI answers with Wikipedia and OpenAlex citations plus natural multi-speaker Gemini TTS voices; Paid Tier keys also unlock live Google Search and Google Maps grounding.</p>
 
     <h3>Can I use Wondercast without an API key?</h3>
     <p>Yes. On devices that support Apple Intelligence, tap <strong>Try On-Device Preview (Limited)</strong> during onboarding or select <strong>On-Device (Apple Intelligence)</strong> in Settings. Wondercast will retrieve external references from Wikipedia and OpenAlex, verify answers on-device, and synthesize audio using Apple's built-in <code>AVSpeechSynthesizer</code>. You can also configure any OpenAI-compatible endpoint in Settings.</p>
@@ -100,11 +100,11 @@
     <h3>How do scheduled podcasts and quota auto-retry work?</h3>
     <p>In <strong>Settings</strong>, you can enable a weekly podcast schedule or auto-generation when your unanswered/unfeatured backlog crosses a duration threshold. Background tasks run opportunistically via iOS <code>BGProcessingTask</code> (especially when plugged in overnight). If a Gemini daily quota limit is reached and <strong>Auto-Retry After Quota Reset</strong> is enabled, Wondercast schedules a background retry after the quota resets while charging.</p>
 
-    <h3>How do I send TestFlight beta feedback?</h3>
-    <p>Take a screenshot while testing to send feedback directly through the Apple TestFlight app, open an issue on <a href="https://github.com/kpj/Wondercast-docs/issues">GitHub Issues</a>, or email <a href="mailto:kim.philipp.jablonski@gmail.com">kim.philipp.jablonski@gmail.com</a>.</p>
+    <h3>How do I report a bug or share feedback?</h3>
+    <p>Open an issue on <a href="https://github.com/kpj/Wondercast-docs/issues">GitHub Issues</a> or email <a href="mailto:kim.philipp.jablonski@gmail.com">kim.philipp.jablonski@gmail.com</a> with your iOS version and app version from <strong>Settings → Help &amp; Setup</strong>.</p>
 
     <h3>How do I remove my API keys or delete my data?</h3>
-    <p>Open <strong>Settings → AI &amp; Speech</strong> (or <strong>Research Sources</strong>) and tap <strong>Remove Saved API Key</strong>. You can swipe to delete individual questions or podcast episodes in the app, or uninstall Wondercast to erase all local data.</p>
+    <p>Open <strong>Settings → AI &amp; Speech</strong> (or <strong>Research Sources</strong>) and tap <strong>Remove Saved API Key</strong>. To delete an individual question or podcast episode, long-press its row and choose <strong>Delete</strong> (or tap the trash icon in Question Detail or Podcast Player). Uninstall Wondercast to erase all local data.</p>
 
     <footer>
       <a href="privacy.html">Privacy Policy</a> · <a href="index.html">Home</a>
